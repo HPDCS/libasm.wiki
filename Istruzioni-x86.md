@@ -7,6 +7,7 @@ L'idea è di avere una tabella che guida la generazione dei byte, usando funzion
 
 **Opcode** | **Dimensione** |**Argomento/i** | **Note** 
 -----------|----------------|----------------|---------
+add        | quadword       | IMM, REG       | per lo stack
 mov        | byte           | IMM, ADDR      | -
 mov        | byte           | IMM, REG       | -
 mov        | word           | IMM, ADDR      | -
@@ -19,3 +20,6 @@ movs       | byte           | -              | -
 movs       | word           | -              | -
 movs       | longword       | -              | -
 movs       | quadword       | -              | -
+popf       | quadword       | -              | -
+pushf      | quadword       | -              | -
+sub        | quadword       | IMM, REG       | per lo stack
