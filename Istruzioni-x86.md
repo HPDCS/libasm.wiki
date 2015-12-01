@@ -8,7 +8,11 @@ L'idea è di avere una tabella che guida la generazione dei byte, usando funzion
 **Opcode** | **Dimensione** |**Argomento/i** | **Note** 
 -----------|----------------|----------------|---------
 mov        | byte           | IMM, ADDR      | -
+mov        | byte           | IMM, REG       | -
 mov        | word           | IMM, ADDR      | -
+mov        | word           | IMM, REG       | -
 mov        | longword       | IMM, ADDR      | -
+mov        | longword       | IMM, REG       | -
 mov        | quadword       | REG, ADDR      | -
 movabs     | quadword       | IMM, REG       | -
+movs       | byte           | -              | -
