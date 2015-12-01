@@ -5,6 +5,10 @@ Questo è l'elenco minimo di istruzioni che x86-gen deve poter gestire per avere
 L'idea è di avere una tabella che guida la generazione dei byte, usando funzioni d'appoggio (ed eventualmente tabelle di sottolivello).
 
 
-**Opcode** | **Argomento/i** | **Note** 
------------|-----------------|---------
-mov        | REG, ADDR       | -
+**Opcode** | **Dimensione** |**Argomento/i** | **Note** 
+-----------|----------------|----------------|---------
+mov        | byte           | IMM, ADDR      | -
+mov        | word           | IMM, ADDR      | -
+mov        | longword       | IMM, ADDR      | -
+mov        | quadword       | REG, ADDR      | -
+movabs     | quadword       | IMM, REG       | -
