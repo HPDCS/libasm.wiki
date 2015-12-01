@@ -16,3 +16,6 @@ mov        | longword       | IMM, REG       | -
 mov        | quadword       | REG, ADDR      | -
 movabs     | quadword       | IMM, REG       | -
 movs       | byte           | -              | -
+movs       | word           | -              | -
+movs       | longword       | -              | -
+movs       | quadword       | -              | -
