@@ -44,11 +44,11 @@ Usiamo questa wiki per appuntare idee in ordine sparso
     	unsigned char mod;
     	unsigned char sib;
     	unsigned char rm;
-    	unsigned long span;		// Quanto in memoria verrà riscritto/letto, o 0x00
     	unsigned char disp_offset;	// La posizione dello spiazzamento dall'inizio dell'istruzione
     	unsigned char disp_size;	// Dimensione in byte del displacement
     	unsigned char imm_offset;	// La posizione dell'immediato dall'inizio dell'istruzione
     	unsigned char imm_size;		// Dimensione in byte dell'immediato
+    	unsigned long span;		// Quanto in memoria verrà riscritto/letto, o 0x00
     }
 
 ***
