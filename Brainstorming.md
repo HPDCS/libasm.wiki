@@ -26,7 +26,7 @@ Per ogni target:
 
 **Strutture dipendenti dall'architettura**
 
-    typedef structu _insn_info_specific_x86 {
+    typedef struct _insn_info_specific_x86 {
     	unsigned long long flags;	// Per contenere cose tipo has_sib, has_rm, has_index, ...
     	unsigned char bytecode[16];
     	unsigned char bytecode_size;
@@ -36,8 +36,10 @@ Per ogni target:
     	unsigned char sib;
     	unsigned char rm;
     	unsigned long span;		// Quanto in memoria verrà riscritto/letto, o 0x00
-    	unsigned long disp_offset;	// La posizione dello spiazzamento dall'inizio dell'istruzione
-    	unsigned int disp_size;		// Dimensione in byte del displacement
+    	unsigned char disp_offset;	// La posizione dello spiazzamento dall'inizio dell'istruzione
+    	unsigned char disp_size;	// Dimensione in byte del displacement
+    	unsigned char imm_offset;	// La posizione dell'immediato dall'inizio dell'istruzione
+    	unsigned char imm_size;		// Dimensione in byte dell'immediato
     }
 
 ***
