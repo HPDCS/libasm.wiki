@@ -40,7 +40,7 @@ Usiamo questa wiki per appuntare idee in ordine sparso
     	unsigned char bytecode[16];
     	unsigned char bytecode_size;
     	unsigned char opcode[3];
-    	unsigned int opcode_size;	// [DC] Dimensione dell'opcode per l'istruzione
+    	unsigned char opcode_size;	// [DC] Dimensione dell'opcode per l'istruzione
     	unsigned char mod;
     	unsigned char sib;
     	unsigned char rm;
