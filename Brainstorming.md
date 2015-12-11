@@ -58,6 +58,9 @@ Usiamo questa wiki per appuntare idee in ordine sparso
     #define FAMILY_X86 0x0001
     #define FAMILY_ARM 0x0002
     ...
+    #define X86_CODE_16 0x0001
+    #define X86_CODE_32 0x0002
+    #define X86_CODE_64 0x0004
 
     int disassemble(const unsigned char *buff, insn_info *insn, insn_info_specific *insn_specific, int family, int flags);
     int assemble(const unsigned char *instruction, insn_info *insn, insn_info_specific *insn_specific, int family, int flags);
