@@ -11,6 +11,7 @@ Usiamo questa wiki per appuntare idee in ordine sparso
 
 **Strutture Essenziali**
 
+```C
     typedef struct _insn_info {
     	unsigned char		mnemonic[16];
     	unsigned char		instruction[32];
@@ -50,6 +51,7 @@ Usiamo questa wiki per appuntare idee in ordine sparso
     	unsigned char imm_size;		// Dimensione in byte dell'immediato
     	unsigned long span;		// Quanto in memoria verrà riscritto/letto, o 0x00
     }
+```
 
 ***
 
