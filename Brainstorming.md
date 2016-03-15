@@ -24,9 +24,11 @@ Usiamo questa wiki per appuntare idee in ordine sparso
     	_insn_info_specific_x86	x86;
     	_insn_info_specific_arm	arm;
     } insn_info_specific;
+```
 
 **Strutture dipendenti dall'architettura**
 
+```C
     #define X86_MOD	0x0001
     #define X86_RM	0x0002
     #define X86_SIB	0x0004
@@ -57,6 +59,7 @@ Usiamo questa wiki per appuntare idee in ordine sparso
 
 **API essenziali**
 
+```C
     #define FAMILY_X86 0x0001
     #define FAMILY_ARM 0x0002
     ...
@@ -66,3 +69,4 @@ Usiamo questa wiki per appuntare idee in ordine sparso
 
     int disassemble(const unsigned char *buff, insn_info *insn, insn_info_specific *insn_specific, int family, int flags);
     int assemble(const unsigned char *instruction, insn_info *insn, insn_info_specific *insn_specific, int family, int flags);
+```
